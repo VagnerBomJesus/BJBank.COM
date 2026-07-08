@@ -28,7 +28,7 @@ body {
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 
-.container { width: min(1120px, 92%); margin: 0 auto; }
+.container { width: min(1440px, 95%); margin: 0 auto; }
 
 h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; }
 h1 { font-size: clamp(2.4rem, 5.2vw, 4rem); font-weight: 800; }
@@ -229,7 +229,7 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 
 /* ===== Features / bento ===== */
 .features { padding: 6rem 0; }
-.section-head { text-align: center; max-width: 42rem; margin: 0 auto 3.5rem; }
+.section-head { text-align: center; max-width: 52rem; margin: 0 auto 3.5rem; }
 .section-head p { color: var(--muted); margin-top: 1rem; }
 
 .bento {
@@ -347,7 +347,7 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 .flow-title i { color: var(--blue); font-size: 1.05rem; }
 .screens-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 1.5rem;
 }
 .screen-card {
@@ -411,7 +411,7 @@ h3 { font-size: 1.25rem; font-weight: 700; }
 
 /* ===== FAQ ===== */
 .faq { padding: 5.5rem 0; }
-.faq-inner { max-width: 46rem; }
+.faq-inner { max-width: 62rem; }
 .faq .section-head { margin-bottom: 2.5rem; }
 .faq details {
   background: var(--surface);
@@ -474,7 +474,7 @@ body.pt a.lang-pt { display: inline; }
 body.pt a.lang-en { display: none; }
 
 .legal { padding: 4rem 0 5rem; }
-.legal-inner { max-width: 46rem; }
+.legal-inner { max-width: 58rem; }
 .legal h1 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; margin: 0.5rem 0 0.4rem; }
 .legal-date { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.8rem; }
 .legal-note {
@@ -509,12 +509,8 @@ body.pt a.lang-en { display: none; }
   .card-wide { grid-column: span 1; flex-direction: column; padding: 2.2rem 2.2rem 0; }
   .card-wide .card-copy { padding-bottom: 0; }
   .card-wide img { width: min(260px, 80%); margin: 0 auto; }
-  .screens-grid { grid-template-columns: repeat(2, 1fr); }
   .about-grid { grid-template-columns: 1fr; }
   .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
   .nav-links { display: none; }
 }
 
-@media (max-width: 600px) {
-  .screens-grid { grid-template-columns: 1fr; }
-}
