@@ -26,6 +26,7 @@
         <a href="#features" data-i18n="nav.features">Features</a>
         <a href="#security" data-i18n="nav.security">Security</a>
         <a href="#app" data-i18n="nav.app">The App</a>
+        <a href="#about" data-i18n="nav.about">About</a>
         <a href="#faq">FAQ</a>
       </nav>
       <div class="nav-actions">
@@ -190,37 +191,185 @@
     </div>
   </section>
 
-  <!-- ===== GALLERY ===== -->
+  <!-- ===== THE APP ===== -->
   <section class="gallery" id="app">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow" data-i18n="gallery.eyebrow">The App</span>
-        <h2 data-i18n="gallery.title">Designed down to the detail.</h2>
-        <p data-i18n="gallery.sub">Browse the BJ Bank screens, from first launch to the transfer receipt.</p>
+        <h2 data-i18n="gallery.title">Every section, in detail.</h2>
+        <p data-i18n="gallery.sub">A complete overview of what was developed, screen by screen, from first launch to account management.</p>
       </div>
-    </div>
-    <div class="gallery-track" tabindex="0" aria-label="App screens gallery">
-      <figure><img src="assets/screens/splash.png" alt="Splash screen with the BJ logo" loading="lazy"><figcaption data-i18n="gallery.g1">Launch</figcaption></figure>
-      <figure><img src="assets/screens/onboarding.png" alt="BJ Bank welcome screen" loading="lazy"><figcaption>Onboarding</figcaption></figure>
-      <figure><img src="assets/screens/login.png" alt="Sign-in screen" loading="lazy"><figcaption>Login</figcaption></figure>
-      <figure><img src="assets/screens/home.png" alt="Home screen with balance" loading="lazy"><figcaption data-i18n="gallery.g4">Home</figcaption></figure>
-      <figure><img src="assets/screens/transferencia.png" alt="Transfer screen" loading="lazy"><figcaption data-i18n="gallery.g5">Transfer</figcaption></figure>
-      <figure><img src="assets/screens/recibo.png" alt="Transfer receipt" loading="lazy"><figcaption data-i18n="gallery.g6">Receipt</figcaption></figure>
-      <figure><img src="assets/screens/cartoes.png" alt="Card management" loading="lazy"><figcaption data-i18n="gallery.g7">Cards</figcaption></figure>
-      <figure><img src="assets/screens/estatisticas.png" alt="Statistics" loading="lazy"><figcaption data-i18n="gallery.g8">Statistics</figcaption></figure>
-      <figure><img src="assets/screens/recuperar-pass.png" alt="Password recovery" loading="lazy"><figcaption data-i18n="gallery.g9">Account recovery</figcaption></figure>
-      <figure><img src="assets/screens/definicoes.png" alt="App settings" loading="lazy"><figcaption data-i18n="gallery.g10">Settings</figcaption></figure>
+
+      <h3 class="flow-title"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <span data-i18n="app.flow1">Onboarding and access</span></h3>
+      <div class="screens-grid">
+        <figure class="screen-card">
+          <img src="assets/screens/splash.png" alt="Splash screen with the BJ logo" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s1t">Launch</h4>
+            <p data-i18n="app.s1d">The app starts with the BJ Bank identity while the secure session environment is prepared.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/onboarding.png" alt="BJ Bank welcome screen" loading="lazy">
+          <figcaption>
+            <h4>Onboarding</h4>
+            <p data-i18n="app.s2d">A guided tour introduces the bank and its quantum-grade security before the first use.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/criar-conta.png" alt="Account creation screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s3t">Create account</h4>
+            <p data-i18n="app.s3d">Fully digital registration with name, email, phone number and password, with terms acceptance.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/criar-pin.png" alt="PIN creation screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s4t">Create PIN</h4>
+            <p data-i18n="app.s4d">A personal PIN is defined for quick access and confirmation of sensitive operations.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/login.png" alt="Sign-in screen" loading="lazy">
+          <figcaption>
+            <h4>Login</h4>
+            <p data-i18n="app.s5d">Sign in with email and password, or biometrics, over a channel protected by post-quantum cryptography.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/recuperar-pass.png" alt="Password recovery screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s6t">Account recovery</h4>
+            <p data-i18n="app.s6d">Password recovery through a one-time code (OTP) sent to the registered email address.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3 class="flow-title"><i class="fa-solid fa-money-bill-transfer" aria-hidden="true"></i> <span data-i18n="app.flow2">Day-to-day banking</span></h3>
+      <div class="screens-grid">
+        <figure class="screen-card">
+          <img src="assets/screens/home.png" alt="Home screen with balance" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s7t">Home</h4>
+            <p data-i18n="app.s7d">Available balance, IBAN, quick actions (transfer, MB WAY, QR code) and recent activity at a glance.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/transferencia.png" alt="SEPA transfer screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s8t">SEPA transfer</h4>
+            <p data-i18n="app.s8d">Transfers by IBAN with amount and description, signed with CRYSTALS-Dilithium before submission.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/mbway.png" alt="MB WAY send money screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s9t">MB WAY send</h4>
+            <p data-i18n="app.s9d">Send money instantly to any phone number registered with MB WAY.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/pedir-mbway.png" alt="MB WAY request money screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s10t">MB WAY request</h4>
+            <p data-i18n="app.s10d">Request money from a contact via MB WAY and follow the request until it is accepted.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/recibo.png" alt="Transfer receipt screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s11t">Receipt</h4>
+            <p data-i18n="app.s11d">Every operation generates a detailed receipt with date, amount, parties and security seal.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/historico.png" alt="Transaction history screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s12t">History</h4>
+            <p data-i18n="app.s12d">Complete movement history with automatic categorisation and operation status.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/pesquisa.png" alt="Transaction search screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s13t">Search</h4>
+            <p data-i18n="app.s13d">Search and filter transactions by description, date or amount to find any movement quickly.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3 class="flow-title"><i class="fa-solid fa-sliders" aria-hidden="true"></i> <span data-i18n="app.flow3">Management and control</span></h3>
+      <div class="screens-grid">
+        <figure class="screen-card">
+          <img src="assets/screens/cartoes.png" alt="Card management screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s14t">Cards</h4>
+            <p data-i18n="app.s14d">Virtual and physical cards: block, unblock, view details, set limits or remove a card.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/estatisticas.png" alt="Statistics screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s15t">Statistics</h4>
+            <p data-i18n="app.s15d">Monthly evolution of the balance with received and spent totals, month by month.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/perfil.png" alt="Profile screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s16t">Profile</h4>
+            <p data-i18n="app.s16d">Personal data and account information, always under the account holder's control.</p>
+          </figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/definicoes.png" alt="Settings screen" loading="lazy">
+          <figcaption>
+            <h4 data-i18n="app.s17t">Settings</h4>
+            <p data-i18n="app.s17d">Security options, biometrics, notifications and session preferences in one place.</p>
+          </figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <!-- ===== APP INFO ===== -->
-  <section class="appinfo">
-    <div class="container appinfo-grid">
-      <div class="appinfo-item"><strong>1.0.0</strong><span data-i18n="info.i1">Current version</span></div>
-      <div class="appinfo-item"><strong>Android 7.0+</strong><span data-i18n="info.i2">Compatibility</span></div>
-      <div class="appinfo-item"><strong>24 MB</strong><span data-i18n="info.i3">Download size</span></div>
-      <div class="appinfo-item"><strong>PEGI 3</strong><span data-i18n="info.i4">Content rating</span></div>
-      <div class="appinfo-item"><strong>06/02/2026</strong><span data-i18n="info.i5">Release date</span></div>
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="about.eyebrow">About the app</span>
+        <h2 data-i18n="about.title">What was developed.</h2>
+        <p data-i18n="about.sub">BJ Bank was built so you can manage your money simply, without compromising security. The architecture relies on cryptographic standards prepared for the next decade.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3><i class="fa-solid fa-list-check" aria-hidden="true"></i> <span data-i18n="about.devT">Implemented modules</span></h3>
+          <ul class="dev-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d1">Fully digital account opening with guided onboarding</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d2">Authentication with biometrics, PIN and email OTP</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d3">National and international SEPA transfers</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d4">MB WAY payments: send and request money</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d5">Bill payments and ATM references</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d6">Virtual cards and physical card management</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d7">History with search, receipts and automatic categorisation</span></li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> <span data-i18n="about.d8">Monthly statistics and real-time notifications</span></li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span data-i18n="about.infoT">Store information</span></h3>
+          <dl class="info-list">
+            <div><dt data-i18n="about.i1">Current version</dt><dd>1.0.0</dd></div>
+            <div><dt data-i18n="about.i2">Released / updated</dt><dd>06/02/2026</dd></div>
+            <div><dt data-i18n="about.i3">Requires</dt><dd>Android 7.0+</dd></div>
+            <div><dt data-i18n="about.i4">Download size</dt><dd>24 MB</dd></div>
+            <div><dt data-i18n="about.i5">Content rating</dt><dd>PEGI 3</dd></div>
+            <div><dt data-i18n="about.i6">Interactive elements</dt><dd data-i18n="about.i6v">Users interact</dd></div>
+            <div><dt data-i18n="about.i7">Tested devices</dt><dd>Samsung SM-A202F, Google Sdk_gphone64_x86_64</dd></div>
+            <div><dt data-i18n="about.i8">Distribution</dt><dd>Google Play</dd></div>
+          </dl>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -233,23 +382,43 @@
       </div>
       <details>
         <summary data-i18n="faq.q1">What is post-quantum cryptography (PQC)?</summary>
-        <p data-i18n="faq.a1">It is a new generation of cryptographic algorithms designed to resist attacks from quantum computers. BJ Bank uses standards such as CRYSTALS-Dilithium to sign and protect all communications and operations.</p>
+        <p data-i18n="faq.a1">It is a new generation of cryptographic algorithms designed to resist attacks from quantum computers. BJ Bank uses standards such as CRYSTALS-Dilithium to sign and protect all communications and operations, so your data stays safe even against future threats.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q2">Is the app free?</summary>
-        <p data-i18n="faq.a2">Yes. You can download BJ Bank for free on Google Play and open your account in minutes, with fully digital onboarding.</p>
+        <summary data-i18n="faq.q2">How do I open an account?</summary>
+        <p data-i18n="faq.a2">Download BJ Bank from Google Play and follow the guided onboarding: enter your name, email, phone number and password, confirm your email with a one-time code, set your PIN and the account is ready to use. The whole process takes only a few minutes and requires no paperwork.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q3">Which devices are supported?</summary>
-        <p data-i18n="faq.a3">Any Android device running version 7.0 or higher. The download takes about 24 MB.</p>
+        <summary data-i18n="faq.q3">Is the app free?</summary>
+        <p data-i18n="faq.a3">Yes. You can download BJ Bank for free on Google Play and open your account in minutes. There are no subscription fees for using the application.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q4">How are sensitive operations protected?</summary>
-        <p data-i18n="faq.a4">In addition to post-quantum cryptography, all sensitive operations require multi-factor authentication: biometrics (fingerprint or Face ID) and a one-time code sent by email. The session locks automatically after inactivity.</p>
+        <summary data-i18n="faq.q4">Which devices are supported?</summary>
+        <p data-i18n="faq.a4">Any Android device running version 7.0 or higher. The download takes about 24 MB. The app has been verified on physical devices (such as the Samsung SM-A202F) and Android emulators.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q5">Does BJ Bank comply with European regulation?</summary>
-        <p data-i18n="faq.a5">Yes. The application complies with the PSD2 directive and the General Data Protection Regulation (GDPR).</p>
+        <summary data-i18n="faq.q5">How are sensitive operations protected?</summary>
+        <p data-i18n="faq.a5">In addition to post-quantum cryptography, all sensitive operations require multi-factor authentication: biometrics (fingerprint or Face ID) or PIN, and a one-time code sent by email. The session locks automatically after a period of inactivity.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q6">I forgot my password. How do I recover access?</summary>
+        <p data-i18n="faq.a6">On the sign-in screen, choose the password recovery option. A one-time code (OTP) is sent to your registered email address; after confirming it, you can define a new password and sign in again.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q7">How do I block my card if it is lost or stolen?</summary>
+        <p data-i18n="faq.a7">Open the Cards section and tap Block. The card is blocked immediately and can be unblocked at any time from the same screen. You can also view card details, set limits or remove the card.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q8">Can I use MB WAY with BJ Bank?</summary>
+        <p data-i18n="faq.a8">Yes. MB WAY is integrated in the app: you can send money to any phone number and request money from your contacts, with real-time notifications for each operation.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q9">What data does the app collect and how is it used?</summary>
+        <p data-i18n-html="faq.a9">The app processes only the data needed to provide the banking service: identification data, contact details and transaction data. Nothing is sold or shared for advertising. Full details are available in our <a href="privacy.html">Privacy Policy</a>.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q10">Does BJ Bank comply with European regulation?</summary>
+        <p data-i18n-html="faq.a10">Yes. The application complies with the PSD2 directive and the General Data Protection Regulation (GDPR). You can read the rules that apply to the service in the <a href="terms.html">Terms of Use</a>.</p>
       </details>
     </div>
   </section>
@@ -280,7 +449,13 @@
         <h4 data-i18n="footer.product">Product</h4>
         <a href="#features" data-i18n="nav.features">Features</a>
         <a href="#security" data-i18n="nav.security">Security</a>
+        <a href="#app" data-i18n="nav.app">The App</a>
         <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.legal_h">Legal</h4>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
       </div>
       <div class="footer-col">
         <h4 data-i18n="footer.links">Links</h4>
@@ -299,6 +474,7 @@
         "nav.features": "Funcionalidades",
         "nav.security": "Segurança",
         "nav.app": "A App",
+        "nav.about": "Sobre",
         "nav.cta": "Obter a app",
         "hero.badge": "Novo · Versão 1.0.0 · Lançada a 06/02/2026",
         "hero.title": "O teu dinheiro, protegido para a <span class=\"accent\">era quântica</span>.",
@@ -347,36 +523,93 @@
         "promise.c3": "Pagamento de serviços e referências multibanco",
         "promise.c4": "Biometria e Face ID",
         "gallery.eyebrow": "A App",
-        "gallery.title": "Desenhada ao pormenor.",
-        "gallery.sub": "Percorre os ecrãs do BJ Bank, do primeiro arranque ao recibo de transferência.",
-        "gallery.g1": "Arranque",
-        "gallery.g4": "Início",
-        "gallery.g5": "Transferir",
-        "gallery.g6": "Recibo",
-        "gallery.g7": "Cartões",
-        "gallery.g8": "Estatísticas",
-        "gallery.g9": "Recuperar acesso",
-        "gallery.g10": "Definições",
-        "info.i1": "Versão atual",
-        "info.i2": "Compatibilidade",
-        "info.i3": "Tamanho da transferência",
-        "info.i4": "Classificação de conteúdo",
-        "info.i5": "Data de lançamento",
+        "gallery.title": "Todas as secções, em detalhe.",
+        "gallery.sub": "Uma visão completa do que foi desenvolvido, ecrã a ecrã, do primeiro arranque à gestão da conta.",
+        "app.flow1": "Onboarding e acesso",
+        "app.flow2": "Banca do dia a dia",
+        "app.flow3": "Gestão e controlo",
+        "app.s1t": "Arranque",
+        "app.s1d": "A app inicia com a identidade BJ Bank enquanto o ambiente de sessão segura é preparado.",
+        "app.s2d": "Uma visita guiada apresenta o banco e a segurança de nível quântico antes da primeira utilização.",
+        "app.s3t": "Criar conta",
+        "app.s3d": "Registo 100% digital com nome, email, telemóvel e palavra-passe, com aceitação de termos.",
+        "app.s4t": "Criar PIN",
+        "app.s4d": "É definido um PIN pessoal para acesso rápido e confirmação de operações sensíveis.",
+        "app.s5d": "Início de sessão com email e palavra-passe, ou biometria, num canal protegido por criptografia pós-quântica.",
+        "app.s6t": "Recuperar acesso",
+        "app.s6d": "Recuperação da palavra-passe através de um código de utilização única (OTP) enviado para o email registado.",
+        "app.s7t": "Início",
+        "app.s7d": "Saldo disponível, IBAN, ações rápidas (transferir, MB WAY, código QR) e atividade recente num relance.",
+        "app.s8t": "Transferência SEPA",
+        "app.s8d": "Transferências por IBAN com montante e descrição, assinadas com CRYSTALS-Dilithium antes do envio.",
+        "app.s9t": "Enviar MB WAY",
+        "app.s9d": "Envia dinheiro instantaneamente para qualquer número de telemóvel registado no MB WAY.",
+        "app.s10t": "Pedir MB WAY",
+        "app.s10d": "Pede dinheiro a um contacto via MB WAY e acompanha o pedido até ser aceite.",
+        "app.s11t": "Recibo",
+        "app.s11d": "Cada operação gera um recibo detalhado com data, montante, intervenientes e selo de segurança.",
+        "app.s12t": "Histórico",
+        "app.s12d": "Histórico completo de movimentos com categorização automática e estado de cada operação.",
+        "app.s13t": "Pesquisa",
+        "app.s13d": "Pesquisa e filtra transações por descrição, data ou montante para encontrar qualquer movimento rapidamente.",
+        "app.s14t": "Cartões",
+        "app.s14d": "Cartões virtuais e físicos: bloquear, desbloquear, ver dados, definir limites ou eliminar um cartão.",
+        "app.s15t": "Estatísticas",
+        "app.s15d": "Evolução mensal do saldo com totais de recebido e gasto, mês a mês.",
+        "app.s16t": "Perfil",
+        "app.s16d": "Dados pessoais e informações da conta, sempre sob o controlo do titular.",
+        "app.s17t": "Definições",
+        "app.s17d": "Opções de segurança, biometria, notificações e preferências de sessão num só lugar.",
+        "about.eyebrow": "Sobre a app",
+        "about.title": "O que foi desenvolvido.",
+        "about.sub": "O BJ Bank foi construído para que possas gerir o teu dinheiro de forma simples, sem comprometer a segurança. A arquitetura aposta em standards criptográficos preparados para a próxima década.",
+        "about.devT": "Módulos implementados",
+        "about.d1": "Abertura de conta 100% digital com onboarding guiado",
+        "about.d2": "Autenticação com biometria, PIN e OTP por email",
+        "about.d3": "Transferências SEPA nacionais e internacionais",
+        "about.d4": "Pagamentos MB WAY: enviar e pedir dinheiro",
+        "about.d5": "Pagamento de serviços e referências multibanco",
+        "about.d6": "Cartões virtuais e gestão de cartões físicos",
+        "about.d7": "Histórico com pesquisa, recibos e categorização automática",
+        "about.d8": "Estatísticas mensais e notificações em tempo real",
+        "about.infoT": "Informação da loja",
+        "about.i1": "Versão atual",
+        "about.i2": "Lançada / atualizada",
+        "about.i3": "Requer",
+        "about.i4": "Tamanho da transferência",
+        "about.i5": "Classificação de conteúdo",
+        "about.i6": "Elementos interativos",
+        "about.i6v": "Os utilizadores interagem",
+        "about.i7": "Dispositivos testados",
+        "about.i8": "Distribuição",
         "faq.title": "Perguntas frequentes",
         "faq.q1": "O que é criptografia pós-quântica (PQC)?",
-        "faq.a1": "É uma nova geração de algoritmos criptográficos desenhados para resistir a ataques de computadores quânticos. O BJ Bank usa standards como o CRYSTALS-Dilithium para assinar e proteger todas as comunicações e operações.",
-        "faq.q2": "A app é gratuita?",
-        "faq.a2": "Sim. Podes descarregar o BJ Bank gratuitamente no Google Play e abrir a tua conta em minutos, com onboarding 100% digital.",
-        "faq.q3": "Que dispositivos são compatíveis?",
-        "faq.a3": "Qualquer dispositivo Android com a versão 7.0 ou superior. A transferência ocupa cerca de 24 MB.",
-        "faq.q4": "Como são protegidas as operações sensíveis?",
-        "faq.a4": "Além da criptografia pós-quântica, todas as operações sensíveis exigem autenticação multi-fator: biometria (impressão digital ou Face ID) e código de utilização única enviado por email. A sessão bloqueia automaticamente por inatividade.",
-        "faq.q5": "O BJ Bank cumpre a regulamentação europeia?",
-        "faq.a5": "Sim. A aplicação está em conformidade com a diretiva PSD2 e com o Regulamento Geral de Proteção de Dados (RGPD).",
+        "faq.a1": "É uma nova geração de algoritmos criptográficos desenhados para resistir a ataques de computadores quânticos. O BJ Bank usa standards como o CRYSTALS-Dilithium para assinar e proteger todas as comunicações e operações, para que os teus dados fiquem seguros mesmo perante ameaças futuras.",
+        "faq.q2": "Como abro uma conta?",
+        "faq.a2": "Descarrega o BJ Bank no Google Play e segue o onboarding guiado: introduz nome, email, telemóvel e palavra-passe, confirma o email com um código de utilização única, define o PIN e a conta fica pronta a usar. Todo o processo demora poucos minutos e não exige papéis.",
+        "faq.q3": "A app é gratuita?",
+        "faq.a3": "Sim. Podes descarregar o BJ Bank gratuitamente no Google Play e abrir a tua conta em minutos. Não existem subscrições pelo uso da aplicação.",
+        "faq.q4": "Que dispositivos são compatíveis?",
+        "faq.a4": "Qualquer dispositivo Android com a versão 7.0 ou superior. A transferência ocupa cerca de 24 MB. A app foi verificada em dispositivos físicos (como o Samsung SM-A202F) e em emuladores Android.",
+        "faq.q5": "Como são protegidas as operações sensíveis?",
+        "faq.a5": "Além da criptografia pós-quântica, todas as operações sensíveis exigem autenticação multi-fator: biometria (impressão digital ou Face ID) ou PIN, e um código de utilização única enviado por email. A sessão bloqueia automaticamente após um período de inatividade.",
+        "faq.q6": "Esqueci-me da palavra-passe. Como recupero o acesso?",
+        "faq.a6": "No ecrã de início de sessão, escolhe a opção de recuperação de palavra-passe. É enviado um código de utilização única (OTP) para o email registado; depois de o confirmares, podes definir uma nova palavra-passe e voltar a entrar.",
+        "faq.q7": "Como bloqueio o meu cartão em caso de perda ou roubo?",
+        "faq.a7": "Abre a secção Cartões e toca em Bloquear. O cartão fica bloqueado de imediato e pode ser desbloqueado a qualquer momento no mesmo ecrã. Também podes ver os dados do cartão, definir limites ou eliminá-lo.",
+        "faq.q8": "Posso usar MB WAY com o BJ Bank?",
+        "faq.a8": "Sim. O MB WAY está integrado na app: podes enviar dinheiro para qualquer número de telemóvel e pedir dinheiro aos teus contactos, com notificações em tempo real de cada operação.",
+        "faq.q9": "Que dados a app recolhe e como são usados?",
+        "faq.a9": "A app trata apenas os dados necessários para prestar o serviço bancário: dados de identificação, contactos e dados de transações. Nada é vendido nem partilhado para publicidade. Todos os detalhes estão na nossa <a href=\"privacy.html\">Política de Privacidade</a>.",
+        "faq.q10": "O BJ Bank cumpre a regulamentação europeia?",
+        "faq.a10": "Sim. A aplicação está em conformidade com a diretiva PSD2 e com o Regulamento Geral de Proteção de Dados (RGPD). Podes consultar as regras do serviço nos <a href=\"terms.html\">Termos de Utilização</a>.",
         "cta.title": "Descarrega o BJ Bank e abre<br>a tua conta em minutos.",
         "cta.sub": "Banca móvel simples, segura e preparada para o futuro.",
         "footer.about": "Banca móvel segura, desenhada para o futuro da segurança digital.",
         "footer.product": "Produto",
+        "footer.legal_h": "Legal",
+        "footer.privacy": "Política de Privacidade",
+        "footer.terms": "Termos de Utilização",
         "footer.links": "Ligações",
         "footer.legal": "© 2026 BJ Bank · Projeto académico, IPG. Protegido por criptografia pós-quântica."
       }
